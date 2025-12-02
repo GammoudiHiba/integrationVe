@@ -1,0 +1,18 @@
+<RCC>
+    <qresource prefix="/">
+        <file>chat.png</file>
+        <file>ctOS blue bg.png</file>
+        <file>ctOS.png</file>
+        <file>ecl.png</file>
+        <file>emp.png</file>
+        <file>excel.png</file>
+        <file>Image.png</file>
+        <file>m.png</file>
+        <file>prix.png</file>
+        <file>rsd.png</file>
+        <file>stat.png</file>
+        <file>stats.png</file>
+        <file>stats2.png</file>
+        <file>v.png</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,162 @@
+[mot-clé:bonjour]
+Salut ! 😊  
+Bonjour ! Prêt à gérer des maisons ?  
+Hello ! Une maison à ajouter aujourd’hui ?  
+Coucou ! Comment ça va ?  
+Bien le bonjour ! Que puis-je faire pour vous ?
+
+[mot-clé:hello]
+Hi there!  
+Hello! How can I help?  
+Hey! Need house info?  
+Greetings! Ready to manage properties?
+
+[mot-clé:salut]
+Salut ! Ça roule ?  
+Yo ! Besoin d’un coup de main ?  
+Salut ! Une maison à estimer ?  
+Salut l’artiste ! 😄
+
+[mot-clé:merci]
+Avec plaisir !  
+De rien !  
+Je suis là pour ça.  
+Toujours content d’aider !  
+C’est moi qui te remercie !
+
+[mot-clé:thanks]
+You're welcome!  
+No problem!  
+Glad to help!  
+Anytime!
+
+[mot-clé:aide]
+Dites-moi ce que vous cherchez : une maison, un type, une adresse ?  
+Je peux vous aider à lister, modifier, estimer ou rechercher des maisons.  
+Posez-moi une question sur vos données.  
+Besoin d’aide ? Dites-moi ce que vous voulez faire !  
+Je suis votre assistant immobilier local. Demandez-moi tout !
+
+[mot-clé:comment]
+Dites-moi ce que vous voulez faire : ajouter, modifier, supprimer une maison ?  
+Je peux vous guider pas à pas.  
+Précisez votre demande : maisons, estimation, export, stats ?
+
+[mot-clé:ajouter ]
+Allez dans l’onglet « Maisons », remplissez le formulaire et cliquez sur « Ajouter ».  
+Pour créer une maison, remplissez : adresse, surface, type, pièces, état, occupation.  
+L’ajout se fait via le panneau de gauche dans l’onglet Maisons.
+
+[mot-clé:créer]
+Même chose que « ajouter » : remplissez le formulaire et validez.  
+Créer = Ajouter. Utilisez le bouton vert « Ajouter ».
+
+[mot-clé:modifier ]
+Sélectionnez une maison dans le tableau, double-cliquez ou utilisez « Modifier ».  
+Après modification, cliquez sur le bouton « Modifier » pour enregistrer.  
+La modification met à jour les données dans la base immédiatement.
+
+[mot-clé:supprimer ]
+Sélectionnez une maison dans le tableau, puis cliquez sur « Supprimer » et confirmez.  
+La suppression est définitive. Une boîte de dialogue vous demandera confirmation.
+
+[mot-clé:exporter]
+Cliquez sur le bouton « Exporter en PDF » dans l’onglet Maisons.  
+L’export PDF est disponible en bas à droite de l’interface.  
+Toutes les maisons visibles (filtrées ou non) sont exportées.
+
+[mot-clé:pdf]
+Le PDF contient la liste complète des maisons avec adresse, surface, type et pièces.  
+Fichier enregistré où vous voulez, au format professionnel.  
+Export en un clic → PDF prêt à imprimer ou partager !
+
+[mot-clé:statistiques]
+Le graphique montre la répartition des maisons par type (Villa, Appartement, etc.).  
+Les stats sont générées en temps réel depuis la base.  
+Il se met à jour automatiquement après chaque action.
+
+[mot-clé:graphique]
+C’est un diagramme en barres qui affiche le nombre de maisons par type.  
+Le graphique est juste au-dessus du tableau des maisons.  
+Pas besoin de bouton : il est toujours à jour.
+
+[mot-clé:rechercher]
+Utilisez le champ « Rechercher par adresse » et tapez une partie de l’adresse.  
+La recherche est lancée au clic sur le bouton « Rechercher ».  
+Exemple : tapez « Tunis » pour trouver toutes les adresses à Tunis.
+
+[mot-clé:trier]
+Sélectionnez un type dans la liste déroulante et cliquez sur « Trier ».  
+Le tri place d’abord les maisons du type choisi, puis les autres groupés par type.  
+Le tableau reste en lecture seule après tri.
+
+[mot-clé:estimation]
+L’estimation se fait depuis l’onglet « Estimation ».  
+Choisissez le type et le nombre de pièces, puis cliquez sur « Estimer ».  
+Le prix est donné en milliers de dinars tunisiens (DT), avec une fourchette.
+
+[mot-clé:estimer maison]
+Allez dans l’onglet « Estimation », remplissez type et pièces.  
+Vous pouvez aussi charger les données d’une maison par son ID.  
+L’estimation est calculée dynamiquement, pas stockée.
+
+[mot-clé:charger par id]
+Entrez un ID valide dans le champ prévu, puis cliquez sur « Charger ».  
+Le type et le nombre de pièces seront remplis automatiquement.  
+Permet d’estimer une maison existante en un clic.
+
+
+[mot-clé:application]
+CtOS gère vos maisons, estimations, statistiques et exports.  
+C’est une application 100 % locale, en C++ avec Qt.  
+Aucune donnée ne quitte votre machine.
+
+[mot-clé:base de données]
+Toutes les maisons sont stockées localement (SQLite ou Oracle).  
+Sécurité maximale : vos biens restent chez vous.  
+Aucune connexion internet requise.
+
+[mot-clé:qui es-tu]
+Je suis l’assistant conversationnel de votre gestion immobilière.  
+Je ne suis pas une IA, mais un chatbot local.  
+Je réponds grâce à votre base de données et à mes fichiers de connaissances.
+
+[mot-clé:tu es]
+Un assistant utile, pas une IA.  
+Un outil local, pas un service cloud.  
+Votre partenaire immobilier dans cette application.
+
+[mot-clé:au revoir]
+À bientôt !  
+Au revoir, et bonne gestion !  
+À la prochaine !  
+Prenez soin de vos biens !  
+Bye ! 👋
+
+[mot-clé:bye]
+See you!  
+Bye bye!  
+À plus tard !  
+Goodbye!
+
+[mot-clé:fonctionne]
+L’application fonctionne 100 % en local, sans internet.  
+Elle est rapide, fiable et sécurisée.  
+Testée sur vos propres données maison.
+
+[mot-clé:erreur]
+Si une erreur apparaît, vérifiez :  
+– Adresse non vide  
+– Surface positive  
+– Occupation : « oui » ou « non », pas les deux  
+Relancez si le problème persiste.
+
+[mot-clé:contact]
+Vous êtes l’utilisateur et le gestionnaire.  
+Pas de support externe : tout est local.  
+Vous maîtrisez 100 % de l’application.
+
+[mot-clé:quoi de neuf]
+Rien de neuf, mais vos maisons attendent une estimation !  
+Vérifiez le graphique des stats.  
+Une nouvelle maison à ajouter aujourd’hui ?
